@@ -1,0 +1,179 @@
+{
+    "status": 1,
+    "data": {
+        "banners": [
+            {
+                "id": "b1",
+                "title": "Join Party",
+                "subtitle": "Starting from $1",
+                "action_label": "SEE MORE",
+                "image_url": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600",
+                "background_color": "#F4A31B"
+            },
+            {
+                "id": "b2",
+                "title": "Free Delivery",
+                "subtitle": "On your first 3 orders",
+                "action_label": "ORDER NOW",
+                "image_url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600",
+                "background_color": "#E53935"
+            }
+        ],
+        "food_categories": [
+            {
+                "id": "c1",
+                "name": "Rice",
+                "icon_url": "https://images.unsplash.com/photo-1516684732162-798a0062be99?w=120"
+            },
+            {
+                "id": "c2",
+                "name": "Healthy",
+                "icon_url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=120"
+            },
+            {
+                "id": "c3",
+                "name": "Drink",
+                "icon_url": "https://images.unsplash.com/photo-1544145945-f90425340c7e?w=120"
+            },
+            {
+                "id": "c4",
+                "name": "Fastfood",
+                "icon_url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=120"
+            },
+            {
+                "id": "c5",
+                "name": "Pizza",
+                "icon_url": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=120"
+            },
+            {
+                "id": "c6",
+                "name": "Noodles",
+                "icon_url": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=120"
+            }
+        ],
+        "number_of_active_vouchers": 5,
+        "offer_collections": [
+            {
+                "id": "o1",
+                "title": "FREESHIP",
+                "image_url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=300"
+            },
+            {
+                "id": "o2",
+                "title": "DEAL $1",
+                "image_url": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=300"
+            },
+            {
+                "id": "o3",
+                "title": "NEAR YOU",
+                "image_url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=300"
+            },
+            {
+                "id": "o4",
+                "title": "POPULAR",
+                "image_url": "https://images.unsplash.com/photo-1544145945-f90425340c7e?w=300"
+            }
+        ],
+        "restaurant_collections": [
+            {
+                "id": "rc1",
+                "title": "Recommended for you",
+                "restaurants": [
+                    {
+                        "id": "r1",
+                        "name": "Bamsu Restaurant",
+                        "image_url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400",
+                        "delivery_time_mins": 20,
+                        "rating": 4.1,
+                        "tags": [],
+                        "discount_percent": 0
+                    },
+                    {
+                        "id": "r2",
+                        "name": "B'Fresh Coffee",
+                        "image_url": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400",
+                        "delivery_time_mins": 15,
+                        "rating": 4.5,
+                        "tags": [
+                            "Freeship",
+                            "Near you"
+                        ],
+                        "discount_percent": 0
+                    },
+                    {
+                        "id": "r3",
+                        "name": "Loran Seafood",
+                        "image_url": "https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=400",
+                        "delivery_time_mins": 30,
+                        "rating": 4.2,
+                        "tags": [
+                            "Deal $1"
+                        ],
+                        "discount_percent": 0
+                    },
+                    {
+                        "id": "r4",
+                        "name": "Sakura Sushi",
+                        "image_url": "https://images.unsplash.com/photo-1617196034183-421b4040ed20?w=400",
+                        "delivery_time_mins": 25,
+                        "rating": 4.7,
+                        "tags": [
+                            "Near you"
+                        ],
+                        "discount_percent": 0
+                    }
+                ]
+            },
+            {
+                "id": "rc2",
+                "title": "Sale up to 50%",
+                "restaurants": [
+                    {
+                        "id": "r5",
+                        "name": "Laura Green",
+                        "image_url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400",
+                        "delivery_time_mins": 30,
+                        "rating": 4.2,
+                        "tags": [
+                            "Deal $1"
+                        ],
+                        "discount_percent": 25
+                    },
+                    {
+                        "id": "r6",
+                        "name": "Little Milk",
+                        "image_url": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400",
+                        "delivery_time_mins": 15,
+                        "rating": 4.8,
+                        "tags": [
+                            "Freeship"
+                        ],
+                        "discount_percent": 25
+                    },
+                    {
+                        "id": "r7",
+                        "name": "Pasta Empire",
+                        "image_url": "https://images.unsplash.com/photo-1551183053-bf91798d9f1d?w=400",
+                        "delivery_time_mins": 30,
+                        "rating": 4.3,
+                        "tags": [
+                            "Deal $1"
+                        ],
+                        "discount_percent": 25
+                    },
+                    {
+                        "id": "r8",
+                        "name": "Burger Stop",
+                        "image_url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400",
+                        "delivery_time_mins": 18,
+                        "rating": 4.6,
+                        "tags": [
+                            "Near you"
+                        ],
+                        "discount_percent": 50
+                    }
+                ]
+            }
+        ]
+    }
+}
